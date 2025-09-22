@@ -1,5 +1,5 @@
 services:
-  socialcred:
+  mosim-event-manager:
     image: ghcr.io/jake-schuler/MoSim-Event-Manager:latest
     container_name: MoSim-Event-Manager
     ports:
