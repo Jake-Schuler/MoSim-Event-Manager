@@ -1,7 +1,7 @@
 services:
   socialcred:
     image: ghcr.io/jake-schuler/MoSim-Event-Manager:latest
-    container_name: socialcred
+    container_name: MoSim-Event-Manager
     ports:
       - "8080:8080"
     restart: unless-stopped
