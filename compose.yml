@@ -1,6 +1,6 @@
 services:
   socialcred:
-    image: ghcr.io/jake-schuler/socialcred:latest
+    image: ghcr.io/jake-schuler/MoSim-Event-Manager:latest
     container_name: socialcred
     ports:
       - "8080:8080"
